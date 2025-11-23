@@ -1,0 +1,112 @@
+\doxysection{objects.\+Cloud Class Reference}
+\hypertarget{classobjects_1_1_cloud}{}\label{classobjects_1_1_cloud}\index{objects.Cloud@{objects.Cloud}}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classobjects_1_1_cloud_a37769ace38d06c9ae4c8648c1f78bccb}{Cloud}} (double \mbox{\hyperlink{classobjects_1_1_cloud_a526f89f51f5d068fc922a3440937bd34}{x}}, double \mbox{\hyperlink{classobjects_1_1_cloud_a96fdd78e0d3ac342307e519f40d14133}{y}})
+\item 
+void \mbox{\hyperlink{classobjects_1_1_cloud_ab0a56cbb14f97877e95fda30ec0704d5}{update}} (double dt)
+\item 
+void \mbox{\hyperlink{classobjects_1_1_cloud_a657549b63d6c42366b06a267e189b993}{render}} (Graphics\+Context gc, Image cloud\+Img)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+double \mbox{\hyperlink{classobjects_1_1_cloud_a526f89f51f5d068fc922a3440937bd34}{x}}
+\item 
+double \mbox{\hyperlink{classobjects_1_1_cloud_a96fdd78e0d3ac342307e519f40d14133}{y}}
+\item 
+double \mbox{\hyperlink{classobjects_1_1_cloud_a892406513c697276db8f2694900bf54b}{width}} = 46
+\item 
+double \mbox{\hyperlink{classobjects_1_1_cloud_ae5f9bbb765fe0bfffe6308de23b55e30}{height}} = 14
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents a cloud object in the background of the game. Clouds move slowly from right to left to create a parallax effect. 
+
+\label{doc-constructors}
+\Hypertarget{classobjects_1_1_cloud_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classobjects_1_1_cloud_a37769ace38d06c9ae4c8648c1f78bccb}\index{objects.Cloud@{objects.Cloud}!Cloud@{Cloud}}
+\index{Cloud@{Cloud}!objects.Cloud@{objects.Cloud}}
+\doxysubsubsection{\texorpdfstring{Cloud()}{Cloud()}}
+{\footnotesize\ttfamily \label{classobjects_1_1_cloud_a37769ace38d06c9ae4c8648c1f78bccb} 
+objects.\+Cloud.\+Cloud (\begin{DoxyParamCaption}\item[{double}]{x}{, }\item[{double}]{y}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+Constructs a \doxylink{classobjects_1_1_cloud}{Cloud} at the specified (x, y) position.
+
+
+\begin{DoxyParams}{Parameters}
+{\em x} & initial horizontal position \\
+\hline
+{\em y} & initial vertical position \\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-func-members}
+\Hypertarget{classobjects_1_1_cloud_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classobjects_1_1_cloud_a657549b63d6c42366b06a267e189b993}\index{objects.Cloud@{objects.Cloud}!render@{render}}
+\index{render@{render}!objects.Cloud@{objects.Cloud}}
+\doxysubsubsection{\texorpdfstring{render()}{render()}}
+{\footnotesize\ttfamily \label{classobjects_1_1_cloud_a657549b63d6c42366b06a267e189b993} 
+void objects.\+Cloud.\+render (\begin{DoxyParamCaption}\item[{Graphics\+Context}]{gc}{, }\item[{Image}]{cloud\+Img}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+Renders the cloud on the given Graphics\+Context. Draws an image if provided; otherwise, draws simple ovals as fallback.
+
+
+\begin{DoxyParams}{Parameters}
+{\em gc} & the Graphics\+Context to draw on \\
+\hline
+{\em cloud\+Img} & the Image to draw; can be null \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classobjects_1_1_cloud_ab0a56cbb14f97877e95fda30ec0704d5}\index{objects.Cloud@{objects.Cloud}!update@{update}}
+\index{update@{update}!objects.Cloud@{objects.Cloud}}
+\doxysubsubsection{\texorpdfstring{update()}{update()}}
+{\footnotesize\ttfamily \label{classobjects_1_1_cloud_ab0a56cbb14f97877e95fda30ec0704d5} 
+void objects.\+Cloud.\+update (\begin{DoxyParamCaption}\item[{double}]{dt}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+Updates the cloud\textquotesingle{}s position based on elapsed time. Moves the cloud leftward by speed \texorpdfstring{$\ast$}{*} delta time.
+
+
+\begin{DoxyParams}{Parameters}
+{\em dt} & delta time in seconds since last update \\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-variable-members}
+\Hypertarget{classobjects_1_1_cloud_doc-variable-members}
+\doxysubsection{Member Data Documentation}
+\Hypertarget{classobjects_1_1_cloud_ae5f9bbb765fe0bfffe6308de23b55e30}\index{objects.Cloud@{objects.Cloud}!height@{height}}
+\index{height@{height}!objects.Cloud@{objects.Cloud}}
+\doxysubsubsection{\texorpdfstring{height}{height}}
+{\footnotesize\ttfamily \label{classobjects_1_1_cloud_ae5f9bbb765fe0bfffe6308de23b55e30} 
+double objects.\+Cloud.\+height = 14}
+
+Height of the cloud graphic. \Hypertarget{classobjects_1_1_cloud_a892406513c697276db8f2694900bf54b}\index{objects.Cloud@{objects.Cloud}!width@{width}}
+\index{width@{width}!objects.Cloud@{objects.Cloud}}
+\doxysubsubsection{\texorpdfstring{width}{width}}
+{\footnotesize\ttfamily \label{classobjects_1_1_cloud_a892406513c697276db8f2694900bf54b} 
+double objects.\+Cloud.\+width = 46}
+
+Width of the cloud graphic. \Hypertarget{classobjects_1_1_cloud_a526f89f51f5d068fc922a3440937bd34}\index{objects.Cloud@{objects.Cloud}!x@{x}}
+\index{x@{x}!objects.Cloud@{objects.Cloud}}
+\doxysubsubsection{\texorpdfstring{x}{x}}
+{\footnotesize\ttfamily \label{classobjects_1_1_cloud_a526f89f51f5d068fc922a3440937bd34} 
+double objects.\+Cloud.\+x}
+
+Current x coordinate of the cloud. \Hypertarget{classobjects_1_1_cloud_a96fdd78e0d3ac342307e519f40d14133}\index{objects.Cloud@{objects.Cloud}!y@{y}}
+\index{y@{y}!objects.Cloud@{objects.Cloud}}
+\doxysubsubsection{\texorpdfstring{y}{y}}
+{\footnotesize\ttfamily \label{classobjects_1_1_cloud_a96fdd78e0d3ac342307e519f40d14133} 
+double objects.\+Cloud.\+y}
+
+Current y coordinate of the cloud. 
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+src/main/java/objects/Cloud.\+java\end{DoxyCompactItemize}
